@@ -1,0 +1,263 @@
+---
+id: delete-runtime-backup-state
+title: "Delete runtime backup state"
+sidebar_label: "Delete runtime backup state"
+hide_title: true
+hide_table_of_contents: true
+api: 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
+sidebar_class_name: "delete api-method"
+info_path: docs/apis-tools/orchestration-cluster-api-rest/specifications/orchestration-cluster-api
+custom_edit_url: null
+hide_send_button: true
+---
+
+import MarkerRequiredPermissions from "@site/src/mdx/MarkerRequiredPermissions";
+
+import MarkerAddedInVersion from "@site/src/mdx/MarkerAddedInVersion";
+
+import MarkerStronglyConsistentExtension from "@site/src/mdx/MarkerStronglyConsistentExtension";
+
+import MethodEndpoint from "@theme/ApiExplorer/MethodEndpoint";
+import ParamsDetails from "@theme/ParamsDetails";
+import RequestSchema from "@theme/RequestSchema";
+import StatusCodes from "@theme/StatusCodes";
+import OperationTabs from "@theme/OperationTabs";
+import TabItem from "@theme/TabItem";
+import Heading from "@theme/Heading";
+import Translate from "@docusaurus/Translate";
+
+<Heading as={"h1"} className={"openapi__heading"}>
+  {"Delete runtime backup state"} <MarkerAddedInVersion version="8.10" />
+</Heading>
+
+<MethodEndpoint
+  method={"delete"}
+  path={"/backups/runtime/state"}
+  context={"endpoint"}
+></MethodEndpoint>
+
+<MarkerStronglyConsistentExtension />
+
+Resets the runtime backup state of every partition of the physical tenant, clearing
+all checkpoint info, backup info, checkpoint metadata, and backup ranges. Used when
+switching backup stores.
+
+<MarkerRequiredPermissions
+  permissions={[{ resourceType: "SYSTEM", permissionType: "UPDATE" }]}
+/>
+
+<ParamsDetails parameters={undefined}></ParamsDetails>
+
+<RequestSchema title={"Body"} body={undefined}></RequestSchema>
+
+<StatusCodes
+  id={undefined}
+  label={undefined}
+  responses={{
+    "204": {
+      description: "The runtime backup state has been successfully reset.",
+    },
+    "401": {
+      description: "The request lacks valid authentication credentials.",
+      headers: { "WWW-Authenticate": { schema: { type: "string" } } },
+      content: {
+        "application/problem+json": {
+          schema: {
+            description:
+              "A Problem detail object as described in [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457). There may be additional properties specific to the problem type.\n",
+            type: "object",
+            required: ["type", "title", "status", "detail", "instance"],
+            properties: {
+              type: {
+                type: "string",
+                format: "uri",
+                description: "A URI identifying the problem type.",
+                default: "about:blank",
+                example:
+                  "https://docs.camunda.io/api/v2.0/problem-types/bad-request",
+              },
+              title: {
+                type: "string",
+                description: "A summary of the problem type.",
+                example: "Bad Request",
+              },
+              status: {
+                type: "integer",
+                format: "int32",
+                description: "The HTTP status code for this problem.",
+                example: 400,
+                minimum: 400,
+                maximum: 600,
+              },
+              detail: {
+                type: "string",
+                description: "An explanation of the problem in more detail.",
+                example:
+                  "Request property [maxJobsToActivates] cannot be parsed",
+              },
+              instance: {
+                type: "string",
+                format: "uri-reference",
+                description:
+                  "A URI path identifying the origin of the problem.",
+                example: "/v2/jobs/activation",
+              },
+            },
+            title: "ProblemDetail",
+          },
+        },
+      },
+    },
+    "403": {
+      description: "Forbidden. The request is not allowed.",
+      content: {
+        "application/problem+json": {
+          schema: {
+            description:
+              "A Problem detail object as described in [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457). There may be additional properties specific to the problem type.\n",
+            type: "object",
+            required: ["type", "title", "status", "detail", "instance"],
+            properties: {
+              type: {
+                type: "string",
+                format: "uri",
+                description: "A URI identifying the problem type.",
+                default: "about:blank",
+                example:
+                  "https://docs.camunda.io/api/v2.0/problem-types/bad-request",
+              },
+              title: {
+                type: "string",
+                description: "A summary of the problem type.",
+                example: "Bad Request",
+              },
+              status: {
+                type: "integer",
+                format: "int32",
+                description: "The HTTP status code for this problem.",
+                example: 400,
+                minimum: 400,
+                maximum: 600,
+              },
+              detail: {
+                type: "string",
+                description: "An explanation of the problem in more detail.",
+                example:
+                  "Request property [maxJobsToActivates] cannot be parsed",
+              },
+              instance: {
+                type: "string",
+                format: "uri-reference",
+                description:
+                  "A URI path identifying the origin of the problem.",
+                example: "/v2/jobs/activation",
+              },
+            },
+            title: "ProblemDetail",
+          },
+        },
+      },
+    },
+    "500": {
+      description: "An internal error occurred while processing the request.",
+      content: {
+        "application/problem+json": {
+          schema: {
+            description:
+              "A Problem detail object as described in [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457). There may be additional properties specific to the problem type.\n",
+            type: "object",
+            required: ["type", "title", "status", "detail", "instance"],
+            properties: {
+              type: {
+                type: "string",
+                format: "uri",
+                description: "A URI identifying the problem type.",
+                default: "about:blank",
+                example:
+                  "https://docs.camunda.io/api/v2.0/problem-types/bad-request",
+              },
+              title: {
+                type: "string",
+                description: "A summary of the problem type.",
+                example: "Bad Request",
+              },
+              status: {
+                type: "integer",
+                format: "int32",
+                description: "The HTTP status code for this problem.",
+                example: 400,
+                minimum: 400,
+                maximum: 600,
+              },
+              detail: {
+                type: "string",
+                description: "An explanation of the problem in more detail.",
+                example:
+                  "Request property [maxJobsToActivates] cannot be parsed",
+              },
+              instance: {
+                type: "string",
+                format: "uri-reference",
+                description:
+                  "A URI path identifying the origin of the problem.",
+                example: "/v2/jobs/activation",
+              },
+            },
+            title: "ProblemDetail",
+          },
+        },
+      },
+    },
+    "503": {
+      description:
+        "The service is currently unavailable. This may happen only on some requests where the system creates backpressure to prevent the server's compute resources from being exhausted, avoiding more severe failures. In this case, the title of the error object contains `RESOURCE_EXHAUSTED`. Clients are recommended to eventually retry those requests after a backoff period. You can learn more about the backpressure mechanism here: https://docs.camunda.io/docs/components/zeebe/technical-concepts/internal-processing/#handling-backpressure .\n",
+      content: {
+        "application/problem+json": {
+          schema: {
+            description:
+              "A Problem detail object as described in [RFC 9457](https://www.rfc-editor.org/rfc/rfc9457). There may be additional properties specific to the problem type.\n",
+            type: "object",
+            required: ["type", "title", "status", "detail", "instance"],
+            properties: {
+              type: {
+                type: "string",
+                format: "uri",
+                description: "A URI identifying the problem type.",
+                default: "about:blank",
+                example:
+                  "https://docs.camunda.io/api/v2.0/problem-types/bad-request",
+              },
+              title: {
+                type: "string",
+                description: "A summary of the problem type.",
+                example: "Bad Request",
+              },
+              status: {
+                type: "integer",
+                format: "int32",
+                description: "The HTTP status code for this problem.",
+                example: 400,
+                minimum: 400,
+                maximum: 600,
+              },
+              detail: {
+                type: "string",
+                description: "An explanation of the problem in more detail.",
+                example:
+                  "Request property [maxJobsToActivates] cannot be parsed",
+              },
+              instance: {
+                type: "string",
+                format: "uri-reference",
+                description:
+                  "A URI path identifying the origin of the problem.",
+                example: "/v2/jobs/activation",
+              },
+            },
+            title: "ProblemDetail",
+          },
+        },
+      },
+    },
+  }}
+></StatusCodes>
